@@ -117,7 +117,7 @@ Newest work
 
 * Hadas Kotek, Leon Gatys, Margit Bowler, Yu'an Yang, Shruti Palaskar, Ciro Sannino, Gunnar Lund, Joseph Cheng, Robert Daland, Charlie Maalouf, Jeffrey Bigham. 2026. [**Mention versus Action: Guiding safety policy for content related to harmful topics**](https://journals.linguisticsociety.org/proceedings/index.php/PLSA/article/view/6080/5913). Proceedings of the Linguistic Society of America (PLSA) 11(1).
 
-* Hadas Kotek, Margit Bowler, Patrick Sonnenberg, Yu'an Yang. 2026. [**ProText: A benchmark dataset for measuring (mis)gendering in long-form texts**](https://arxiv.org/abs/2603.27838). Manuscript. 
+* Hadas Kotek, Margit Bowler, Patrick Sonnenberg, Yu'an Yang. 2026. [**ProText: A benchmark dataset for measuring (mis)gendering in long-form texts**](https://arxiv.org/abs/2603.27838). ArXiv preprint. 
 
 *  Hadas Orgad, Michael Toker, Zorik Gekhman, Roi Reichart, Idan Szpektor, Hadas Kotek, Yonatan Belinkov. 2024. [**LLMs Know More Than They Show: On the Intrinsic Representation of LLM Hallucinations**](https://arxiv.org/abs/2410.02707). The Thirteenth International Conference on Learning Representations (ICLR). 
 

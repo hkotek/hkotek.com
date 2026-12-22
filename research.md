@@ -5,12 +5,24 @@ title: Research
 
 My research concentrates on different aspects of the syntax-semantics interface, using both traditional and experimental tools. This work can be divided into several different (but related) research projects.
 
+Responsible AI / Safety Policy
+------------------------------
+
+This strand of work focuses on Responsible AI policy and taxonomy work. Currently this section consists of one paper, as we push to publish more content externally. My team does a lot of internal research on AI ethics, taxonomy, and policy, targeting Apple-specific needs and products.
+
+2026
+: Hadas Kotek, Leon Gatys, Margit Bowler, Yu'an Yang, Shruti Palaskar, Ciro Sannino, Gunnar Lund, Joseph Cheng, Robert Daland, Charlie Maalouf, Jeffrey Bigham. 2026. [**Mention versus Action: Guiding safety policy for content related to harmful topics**](https://journals.linguisticsociety.org/proceedings/index.php/PLSA/article/view/6080/5913). Proceedings of the Linguistic Society of America 11(1).
+
 
 Gender bias and stereotypes
 ---------------------------
 This work explores the representation of gender in linguistics through the lens of examples sentences in textbooks and journal papers. We find pervasive gender bias both in the distribution of arguments and in the lexical choices in examples referring to male and female arguments. This work replicates and extends work conducted in the mid-90s on then-contemporary textbooks.
 
 In earlier co-authored work, we replicated and extended an influential norming study of occupation-denoting nouns, showing that biases and stereotypes associated with men and women have hardly changed between 2003 and 2016.
+
+
+2026
+: Hadas Kotek, Margit Bowler, Patrick Sonnenberg, Yu'an Yang. 2026. [**ProText: A benchmark dataset for measuring (mis)gendering in long-form texts**](https://arxiv.org/abs/2603.27838). ArXiv preprint. 
 
 2024
 : Hadas Kotek, David Q. Sun, Zidi Xiu, Margit Bowler, Christopher Klein. 2025. [**Protected group bias and stereotypes in Large Language Models**](https://arxiv.org/abs/2403.14727). The 101st Annual Meeting of the Linguistic Society of America (LSA).
