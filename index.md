@@ -25,7 +25,7 @@ I am currently a member of the Executive Committee of the [Linguistic Society of
 
 I received my PhD in Linguistics from MIT in 2014, with a dissertation on the syntax, semantics, and processing of questions. Prior to joining Apple, I was a Lecturer in Semantics at Yale and a Visiting Assistant Professor in Syntax at NYU, and I have held a Mellon Postdoctoral Fellowship at McGill University. My academic research focused on different aspects of the syntax-semantics interface, using both traditional and experimental methods. I mainly worked on A-bar phenomena, including *wh*-questions, focus constructions, relative clauses and free relatives, ellipsis, *wh*-indefinites, (focus) intervention effects, and comparatives and superlatives.
 
-Please visit my [About](/about) page for more details concerning my research interests and my academic history. See my [resume](KotekResume-2col.pdf), my [academic CV](KotekCV.pdf), my [MIT linguistics user page](https://linguistics.mit.edu/user/hkotek/), or my [LinkedIn page](https://www.linkedin.com/in/hadas-kotek-phd/) for additional details.
+Please visit my [About](/about) page for more details concerning my research interests and my academic history. See my [resume](KotekResume), my [academic CV](KotekCV.pdf), my [MIT linguistics user page](https://linguistics.mit.edu/user/hkotek/), or my [LinkedIn page](https://www.linkedin.com/in/hadas-kotek-phd/) for additional details.
 
 
 ✨ ️***NEW***✨  Blog 
