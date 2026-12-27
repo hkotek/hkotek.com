@@ -1,6 +1,5 @@
 theme: false
 markdown: kramdown
-disqus_shortname: https-hkotek-com
 
 # Permalinks
 permalink: /blog/:title:output_ext
