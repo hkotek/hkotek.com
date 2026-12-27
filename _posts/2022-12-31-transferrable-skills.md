@@ -1,7 +1,6 @@
 ---
 title: Transferable skills and your resume
 layout: post
-comments: true
 permalink: /blog/altac-transferable_skills/
 categories:
   - altac

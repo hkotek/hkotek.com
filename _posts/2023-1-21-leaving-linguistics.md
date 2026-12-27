@@ -1,7 +1,6 @@
 ---
 title: On leaving academia
 layout: post
-comments: true
 permalink: /blog/on-leaving-academia/
 categories:
   - academia

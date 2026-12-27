@@ -1,7 +1,6 @@
 ---
 title: Alt-Ac informational interviews
 layout: post
-comments: true
 permalink: /blog/altac-informational-interview-questions/
 categories:
   - altac

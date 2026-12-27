@@ -1,7 +1,6 @@
 ---
 title: A guided self-reflection for getting started with Alt-Ac jobs
 layout: post
-comments: true
 permalink: /blog/altac-guided-self-reflection/
 categories:
   - altac

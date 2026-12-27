@@ -1,7 +1,6 @@
 ---
 title: A Science vs Engineering mindset
 layout: post
-comments: true
 permalink: /blog/science-engineering-mindset/
 categories:
   - academia

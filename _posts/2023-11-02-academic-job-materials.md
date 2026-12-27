@@ -1,7 +1,6 @@
 ---
 title: My job application materials (with links)
 layout: post
-comments: true
 permalink: /blog/job-application-materials/
 categories:
   - academia 

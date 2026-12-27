@@ -1,7 +1,6 @@
 ---
 title: The big list of academic job interview questions
 layout: post
-comments: true
 permalink: /blog/academic-job-interview-questions/
 categories:
   - academia

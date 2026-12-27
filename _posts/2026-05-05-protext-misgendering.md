@@ -1,7 +1,6 @@
 ---
 title: Your AI assistant is quietly assigning everyone a gender
 layout: post
-comments: true
 permalink: /blog/protext-misgendering/
 categories:
   - research

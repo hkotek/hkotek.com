@@ -1,7 +1,6 @@
 ---
 title: What AI means for linguists looking for work
 layout: post
-comments: true
 permalink: /blog/what-ai-means-for-linguists-looking-for-work/
 categories:
   - altac

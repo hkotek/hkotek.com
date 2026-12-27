@@ -1,7 +1,6 @@
 ---
 title: "FAQ: My non-academic job market journey"
 layout: post
-comments: true
 permalink: /blog/my-altac-journey/
 categories:
   - altac

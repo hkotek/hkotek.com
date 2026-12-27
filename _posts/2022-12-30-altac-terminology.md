@@ -1,7 +1,6 @@
 ---
 title: Let's talk about terminology
 layout: post
-comments: true
 permalink: /blog/altac-terminology/
 categories:
   - altac

@@ -1,7 +1,6 @@
 ---
 title: Rejection sucks
 layout: post
-comments: true
 permalink: /blog/rejection-sucks/
 categories:
   - academia

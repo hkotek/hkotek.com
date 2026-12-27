@@ -1,7 +1,6 @@
 ---
 title: Translating academic linguistic skills to tech skills
 layout: post
-comments: true
 permalink: /blog/translating-linguist-skills-to-tech-skills/
 categories:
   - altac

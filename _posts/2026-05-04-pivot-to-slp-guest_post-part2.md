@@ -1,7 +1,6 @@
 ---
 title: "Deciding to Pivot Part 2: Revenge of the University Bureaucracy [guest post]"
 layout: post
-comments: true
 permalink: /blog/deciding-to-pivot-linguistics-to-slp-part2/
 categories:
   - altac

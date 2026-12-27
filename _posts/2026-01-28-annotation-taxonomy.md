@@ -1,7 +1,6 @@
 ---
 title: What is annotation? What is taxonomy?
 layout: post
-comments: true
 permalink: /blog/what-is-annotation-taxonomy/
 categories:
   - altac

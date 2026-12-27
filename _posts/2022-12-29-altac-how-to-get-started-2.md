@@ -1,7 +1,6 @@
 ---
 title: Prepping for Alt-Ac jobs (aka taking action)
 layout: post
-comments: true
 permalink: /blog/altac-get-started-doing-prep/
 categories:
   - altac

@@ -1,7 +1,6 @@
 ---
 title: I am a recovered academic
 layout: post
-comments: true
 permalink: /blog/recovered-academic/
 categories:
   - academia
