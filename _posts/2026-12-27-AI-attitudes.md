@@ -24,7 +24,7 @@ This is a very common sentiment, and it is entirely valid. If that's your bounda
 **"These models don't understand language, so why would anyone need a linguist?"** 
 The first half of this is a vital scientific debate, and as a linguist, I deeply value that theoretical rigor. We need people asking these questions. However, the second half doesn't follow. A model can produce fluent text without our theories of language, and companies need people who can tell them when that text is biased, hallucinated, or inappropriate for a particular community or context. 
 
-In industry, the daily work isn't about debating the cognitive reality of the model; it's about whether the product works (fairly, safely, well!) for the people using it, and whether you can show that it does (and when it doesn't, how and why that is the case[^5]). We need practitioners who can take a highly nuanced model failure and translate it into a structured grading rubric, a dataset, or an evaluation pipeline. 
+In industry, the daily work isn't about debating the cognitive reality of the model; it's about whether the product works well, fairly, and safely for the people using it, whether you can show that it does, and, when it doesn't, explain how and why.[^5] We need practitioners who can take a nuanced model failure and translate it into something a team can act on: a grading rubric, a dataset, an evaluation pipeline, a design guideline, or a policy.
 
 **"There are no jobs for linguists anymore."**
 The jobs are there, but the titles have scattered. "Computational linguist" and "language engineer" have become less common. Today, those exact same skills show up under Evaluation, Data Quality, Trust & Safety, Policy, and Conversation Design.[^6] If you search job boards only for "linguist," you will miss most of the openings. 
@@ -58,6 +58,6 @@ I don't have complete answers, but I do know that the generative AI space needs 
 [^1]: This doesn't mean you won't encounter it in job interviews, though. Always ask what technical interviews will cover. 
 [^2]: A useful exercise: explain your research to a non-specialist in terms of the what, the how, and the so what. In an interview, connect it explicitly to the role. If you can't, focus on the skills and how you'd apply them there. 
 [^3]: Appropriate according to some definition, such as a policy, a style guide, or a linguistic theory. Making that definition explicit is the job.
-[^4]: Frankly, you may increasingly struggle to avoid Generative AI in other sectors, too.
+[^4]: Frankly, you may increasingly struggle to avoid generative AI in other sectors, too.
 [^5]: Bonus for providing a root cause analysis *as well as* a proposed path forward to a solution. 
 [^6]: This is a non-exhaustive list!
