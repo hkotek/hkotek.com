@@ -44,9 +44,11 @@ Please visit my [About](/about) page for more details concerning my research int
 
 ### Informational posts about non-academic jobs ###
 
+* [What AI means for linguists looking for work](/blog/what-ai-means-for-linguists-looking-for-work/): my thoughts about how generative AI affects the current job market, and what linguists can do about it.
+
 * [A science vs Engineering mindset (aka Academia vs Industry)](/blog/science-engineering-mindset/): on two major differences between academia an industry: the Science vs Engineering mindset, and teamwork. 
 
-* [My non-academic job market journey](/blog/my-altac-journey/): An FAQ-style post answering the most commonly asked questions about my process of leaving academia and finding my first non-academic job. 
+* [My non-academic job market journey](/blog/my-altac-journey/): an FAQ-style post answering the most commonly asked questions about my process of leaving academia and finding my first non-academic job. 
 
 * [Job application materials](/blog/job-application-materials/): in this post I share two versions of my academic job application materials, one from my first post-PhD cycle and one from the last cycle. I also share the resume that got me my alt-ac job at the end of that last cycle. 
 
