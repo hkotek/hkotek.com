@@ -44,6 +44,8 @@ Please visit my [About](/about) page for more details concerning my research int
 
 ### Informational posts about non-academic jobs ###
 
+* [Advice for linguistics departments, from someone who hires linguists](https://hkotek.com/blog/advice-for-linguistics-departments/): advice for linguistics faculty and departments on how to better prepare students for diverse career paths. 
+
 * [What AI means for linguists looking for work](/blog/what-ai-means-for-linguists-looking-for-work/): my thoughts about how generative AI affects the current job market, and what linguists can do about it.
 
 * [A science vs Engineering mindset (aka Academia vs Industry)](/blog/science-engineering-mindset/): on two major differences between academia an industry: the Science vs Engineering mindset, and teamwork. 
