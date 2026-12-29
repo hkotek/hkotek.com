@@ -60,7 +60,7 @@ In industry, the audience for your findings is often a product manager or an exe
 - **AI tooling fluency.** Students tend toward one of two extremes: relying on LLMs without verifying the output, or avoiding them entirely. Both are a liability in a role where these tools are part of the workflow.
 - **Collaborative work.** Students spend most of their training on individual projects and on critique. They get little practice building on someone else's work, sharing a deliverable, or supporting teammates, which is most of what a job asks for.
 
-## The market
+### The market
 
 - **A tough entry-level market.** Many simple tasks that used to be starting points are now automated. That makes preparation and visible experience matter more than they did a few years ago. This is an important conversation to have with students early and often, so they are aware and set their expectations and preparation accordingly.[^6] 
 
@@ -69,24 +69,24 @@ In industry, the audience for your findings is often a product manager or an exe
 
 Most of this doesn't require new faculty lines or a new curriculum. **If you do only one thing, do the first one: everything else works better when students know their department sees non-academic careers as a legitimate path.**
 
-## Culture
+### Culture
 
 1. **Normalize non-academic paths.** Students pick up quickly whether faculty see industry as a failure or as a legitimate, successful career path.[^3] Faculty who can say "here's a person who did that, and here's what they do" make a difference. You don't need to have worked outside academia yourself, but you need to be able to talk about it without judgment.
 
-2. **Bring practitioners in regularly.** Alumni panels and informational interviews cost almost nothing. Hearing "here is what I do all day" changes what students think is possible. Ask your alumni to come back. Build your **community** and maintain it after students graduate, even if they didn't go into an academic career. The **networking** opportunities it will open up for your students will be invaluable.
+2. **Bring practitioners in regularly.** Alumni panels and informational interviews cost almost nothing. Hearing "here is what I do all day" changes what students think is possible. Ask your alumni to come back. Build your *community* and maintain it after students graduate, even if they didn't go into an academic career. The *networking* opportunities it will open up for your students will be invaluable.
 
-## Curriculum
+### Curriculum
 
-3. **Add a project, not just a paper.** Ask students to **build something**: a small annotated corpus, with written guidelines, an agreement check, and an evaluation. It teaches measurement and documentation and gives them something to show.
+3. **Add a project, not just a paper.** Ask students to *build something and document it*: a small annotated corpus with a design document or annotation guidelines, a policy or taxonomy proposal, a case study, an evaluation or analysis with public code, a dashboard. Let implementation count as a deliverable alongside, or instead of, a research output. Have them *publish the result in a portfolio, website, or GitHub repo* (minus any restricted data),[^8] and check their own results before they publish it. It teaches measurement, documentation and (if done as part of a group project) collaboration, and it gives them something to show to potential employers.
 
-4. **Make teamwork part of the training.** Include projects with a shared deliverable, where students depend on each other's code, data or annotations. Teach **constructive feedback**: how to critique work you want to improve, as opposed to work you're judging. Have students reflect on how the team worked, not just on what it produced.
+4. **Make teamwork part of the training.** Include projects with a shared deliverable, where students depend on each other's code, data or annotations. Teach *constructive feedback*: how to critique work you want to improve, as opposed to work you're judging. Have students reflect on how the team worked, not just on what it produced.
 
 5. **Make a data and methods baseline universal.** One course (or module) that covers Python or R, messy data, version control, and checking the validity of your results would help students in any career, including academia.
 
 6. **Teach AI literacy.** Students should understand, at a basic level, how language models work, how they are evaluated, and where they fail. They should also know how to use AI tools while verifying model outputs. This is where many of the current job openings are, and it's a place where linguistic training is an advantage.
 {: start="3"} 
 
-## Communication and framing
+### Communication and framing
 
 7. **Offer professionalization for non-academic jobs, not just academic ones.** Many departments run job-market workshops for the academic market (CVs, job talks, mock interviews), but very few do the same for industry. Offer the equivalent: a resume and a LinkedIn profile, practice interviews (including technical and behavioral ones), and a session on informational interviews and networking. Alumni who work in industry are a good source of volunteers for mock interviews and resume reviews.
 
@@ -97,7 +97,7 @@ Most of this doesn't require new faculty lines or a new curriculum. **If you do 
 10. **Incorporate job market prep all along the way.** Help students see how their work ties into their potential career after school, not just right before they graduate. What can they take from their project and put on their resume? What can they quantify? What jobs can it tie into? Have those conversations at the end of each course, and with advisees once or twice a year.
 {: start="7"} 
 
-## Experience
+### Experience
 
 11. **Give credit for practical experience.** An internship or practicum (even a short one) for credit lets students try work outside the department and brings something back to it. In addition, or if that's not possible, talk to students about doing an internship over the summer break. If they bring it up themselves, support the initiative rather than redirecting them back to purely academic pursuits.
 {: start="11"} 
@@ -108,7 +108,7 @@ Most of this doesn't require new faculty lines or a new curriculum. **If you do 
 
 - **MA:** the best place for applied tracks, capstone projects, and practicum placements. The shorter timeline makes career preparation a core part of the program.
 
-- **PhD:** students need time and permission to explore careers while they're still funded. Offer practitioner contacts, **opportunities to create deliverables that will translate well on a resume**, and an advisor who treats non-academic options as legitimate. Develop a skills-first mindset and help students develop the vocabulary to translate their research experience into operational value.[^4]
+- **PhD:** students need time and permission to explore careers while they're still funded. Offer practitioner contacts, opportunities to create deliverables that will translate well on a resume, and an advisor who takes non-academic options seriously. Develop a skills-first mindset and help students develop the vocabulary to translate their research experience into operational value.[^4]
 
 
 ## A caution
@@ -139,3 +139,4 @@ I'm describing what I look for, not a formula. Hiring depends on the team, the r
 [^5]: The prevalence of AI coding tools doesn't remove the need to know the language; you can't verify code you can't read. It does mean that you can go a lot farther a lot faster with even rudimentary skills. 
 [^6]: This is as important as explicitly discussing the realities of the academic job market and its sparsity. It means, now more than ever, that students can't rely on industry as a 'fall back' in case their academic plans don't pan out. 
 [^7]: In academia, sharing credit mostly takes the form of citations. I've seen junior academics avoid citing others to preserve a sense of "originality", without realizing that engaging with your research community is part of doing the work. It's a conversation worth having with students.
+[^8]: Follow best practices for publishing data, and make sure students know any restrictions: dataset licenses, participant consent and privacy (including IRB or ethics approvals), and agreements with community members or native speakers about how data collected from them may be used. 
