@@ -46,13 +46,13 @@ In industry, the audience for your findings is often a product manager or an exe
 
 ## What I see missing
 
-**Awareness**
+### Awareness
 
 - **Little exposure to non-academic work.** Many students (and some advisors) haven't met a linguist working in industry, so they don't know the titles, the vocabulary, or the day-to-day work.
 - **Little professionalization for non-academic jobs.** Many departments prepare students for the academic job market with CV workshops, job talks, and mock interviews. Very few do the same for industry: resumes, LinkedIn, interview practice, supporting internships, and teaching how to network.
 - **A vocabulary gap.** "*Computational/analytical linguist*" and "*language engineer*" are less common now. The same skills appear under evaluation, data quality, policy and compliance, conversation design, and speech roles, among others. Students who only search for "*linguist*" miss most of the openings.
 
-**Skills**
+### Skills
 
 - **Operational thinking.** Many students are trained to define, measure, and document, especially in experimental subfields. But that work typically stays inside a paper. Students rarely package it as a standalone, reusable artifact (guidelines, a codebook, a documented dataset) that they can include in a website, portfolio, or GitHub repo. They often don't think of it as a skill at all.
 - **Statistics and data skills.** Many students get little training in statistics. Those who do can often run a test but can't tell when it's the wrong one, or why. Sparse tables, missing data, and multiple categories cause trouble.
@@ -60,22 +60,22 @@ In industry, the audience for your findings is often a product manager or an exe
 - **AI tooling fluency.** Students tend toward one of two extremes: relying on LLMs without verifying the output, or avoiding them entirely. Both are a liability in a role where these tools are part of the workflow.
 - **Collaborative work.** Students spend most of their training on individual projects and on critique. They get little practice building on someone else's work, sharing a deliverable, or supporting teammates, which is most of what a job asks for.
 
-**The market**
+## The market
 
 - **A tough entry-level market.** Many simple tasks that used to be starting points are now automated. That makes preparation and visible experience matter more than they did a few years ago. This is an important conversation to have with students early and often, so they are aware and set their expectations and preparation accordingly.[^6] 
 
 
 ## What departments can do
 
-Most of this doesn't require new faculty lines or a new curriculum. **If you do only one thing, do the first one**: everything else works better when students know their department sees non-academic careers as a legitimate path.
+Most of this doesn't require new faculty lines or a new curriculum. **If you do only one thing, do the first one: everything else works better when students know their department sees non-academic careers as a legitimate path.**
 
-**Culture**
+## Culture
 
 1. **Normalize non-academic paths.** Students pick up quickly whether faculty see industry as a failure or as a legitimate, successful career path.[^3] Faculty who can say "here's a person who did that, and here's what they do" make a difference. You don't need to have worked outside academia yourself, but you need to be able to talk about it without judgment.
 
 2. **Bring practitioners in regularly.** Alumni panels and informational interviews cost almost nothing. Hearing "here is what I do all day" changes what students think is possible. Ask your alumni to come back. Build your **community** and maintain it after students graduate, even if they didn't go into an academic career. The **networking** opportunities it will open up for your students will be invaluable.
 
-**Curriculum**
+## Curriculum
 
 3. **Add a project, not just a paper.** Ask students to **build something**: a small annotated corpus, with written guidelines, an agreement check, and an evaluation. It teaches measurement and documentation and gives them something to show.
 
@@ -84,8 +84,9 @@ Most of this doesn't require new faculty lines or a new curriculum. **If you do 
 5. **Make a data and methods baseline universal.** One course (or module) that covers Python or R, messy data, version control, and checking the validity of your results would help students in any career, including academia.
 
 6. **Teach AI literacy.** Students should understand, at a basic level, how language models work, how they are evaluated, and where they fail. They should also know how to use AI tools while verifying model outputs. This is where many of the current job openings are, and it's a place where linguistic training is an advantage.
+{: start="3"} 
 
-**Communication and framing**
+## Communication and framing
 
 7. **Offer professionalization for non-academic jobs, not just academic ones.** Many departments run job-market workshops for the academic market (CVs, job talks, mock interviews), but very few do the same for industry. Offer the equivalent: a resume and a LinkedIn profile, practice interviews (including technical and behavioral ones), and a session on informational interviews and networking. Alumni who work in industry are a good source of volunteers for mock interviews and resume reviews.
 
@@ -94,11 +95,12 @@ Most of this doesn't require new faculty lines or a new curriculum. **If you do 
 9. **Help students name their skills.** A short session on describing a project as skills ("I designed an experiment, collected and analyzed data from 200 participants, and presented the results") is easy to add. Candidates are hired for the skills they bring more than for specific findings, but students often struggle to say what their training gave them.
 
 10. **Incorporate job market prep all along the way.** Help students see how their work ties into their potential career after school, not just right before they graduate. What can they take from their project and put on their resume? What can they quantify? What jobs can it tie into? Have those conversations at the end of each course, and with advisees once or twice a year.
+{: start="7"} 
 
-**Experience**
+## Experience
 
 11. **Give credit for practical experience.** An internship or practicum (even a short one) for credit lets students try work outside the department and brings something back to it. In addition, or if that's not possible, talk to students about doing an internship over the summer break. If they bring it up themselves, support the initiative rather than redirecting them back to purely academic pursuits.
-
+{: start="11"} 
 
 ## By level
 
