@@ -67,7 +67,7 @@ In industry, the audience for your findings is often a product manager or an exe
 
 ## What departments can do
 
-Most of this doesn't require new faculty lines or a new curriculum. **If you do only one thing, do the first one: everything else works better when students know their department sees non-academic careers as a legitimate path.**
+Most of this doesn't require new faculty lines or a new curriculum. **If you do only one thing, do the first one.** *Everything else works better when students know their department sees non-academic careers as a worthwhile path.*
 
 ### Culture
 
@@ -77,13 +77,13 @@ Most of this doesn't require new faculty lines or a new curriculum. **If you do 
 
 ### Curriculum
 
-3. **Add a project, not just a paper.** Ask students to *build something and document it*: a small annotated corpus with a design document or annotation guidelines, a policy or taxonomy proposal, a case study, an evaluation or analysis with public code, a dashboard. Let implementation count as a deliverable alongside, or instead of, a research output. Have them *publish the result in a portfolio, website, or GitHub repo* (minus any restricted data),[^8] and check their own results before they publish it. It teaches measurement, documentation and (if done as part of a group project) collaboration, and it gives them something to show to potential employers.
+3. **Make a data and methods baseline universal.** One course (or module) that covers Python or R, basic stats, messy data, version control, and checking the validity of their results would help students in any career, including academia. It could be built into a broader Research Methods course, and ideally would come early in the program and be required for all students.
 
-4. **Make teamwork part of the training.** Include projects with a shared deliverable, where students depend on each other's code, data or annotations. Teach *constructive feedback*: how to critique work you want to improve, as opposed to work you're judging. Have students reflect on how the team worked, not just on what it produced.
+4. **Teach AI literacy.** Whatever path students take, they will work alongside AI tools. They should understand, at a basic level, how language models work and what they can and can't do, and know how to use them well: asking good questions, checking the output, and knowing when not to trust it. Linguistic training is an advantage here, and it opens doors well beyond AI roles: it applies to teaching, research, writing, policy, and any job that involves language.
 
-5. **Make a data and methods baseline universal.** One course (or module) that covers Python or R, messy data, version control, and checking the validity of your results would help students in any career, including academia.
+5. **Add a project, not just a paper.** Ask students to *build something and document it*: a small annotated corpus with a design document or annotation guidelines, a policy or taxonomy proposal, a case study, an evaluation or analysis with public code, a dashboard. Let implementation count as a deliverable alongside, or instead of, a research output. Have them *publish the result in a portfolio, website, or GitHub repo* (minus any restricted data).[^8] It teaches measurement, documentation and (if done as part of a group project) collaboration, and it gives them something to show to potential employers.
 
-6. **Teach AI literacy.** Students should understand, at a basic level, how language models work, how they are evaluated, and where they fail. They should also know how to use AI tools while verifying model outputs. This is where many of the current job openings are, and it's a place where linguistic training is an advantage.
+6. **Make teamwork part of the training.** Include projects with a shared deliverable, where students depend on each other's code, data or annotations. Teach *constructive feedback*: how to critique work you want to improve, as opposed to work you're judging. Have students reflect on how the team worked, not just on what it produced.
 {: start="3"} 
 
 ### Communication and framing
@@ -126,7 +126,7 @@ I'm describing what I look for, not a formula. Hiring depends on the team, the r
 &nbsp;
 
 
-*Note: this post reflects my own views, based on my experience hiring and working with linguists in industry. They are not the views of my employer.*
+*Note: this post reflects my own views, based on my experience leading a team and working with linguists and other social scientists in industry. They are not the views of my employer.*
 
 &nbsp;
 
