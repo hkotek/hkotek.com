@@ -19,7 +19,7 @@ My recent post on [**what AI means for linguists looking for work**](https://hko
 
 ## What I look for
 
-1. **Can you turn a judgment into a rule someone else can apply?**
+1. **They can turn a judgment into a rule someone else can apply.**
 Linguists are good at noticing that language is messy. They are trained to observe patterns in language data and develop explanations for both the patterns and the exceptions. In my work, one of the hardest skills is *operationalizing the mess*: writing down a definition clear enough that two people (or a person and a model) would apply it the same way, and noticing where it fails. A candidate who can turn "this response feels inappropriate" into a rubric with examples and edge cases is much more useful than one who can only describe the nuance.
 
 2. **A technical baseline.**
