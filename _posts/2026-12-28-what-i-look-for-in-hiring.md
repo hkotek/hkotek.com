@@ -19,28 +19,28 @@ My recent post on [**what AI means for linguists looking for work**](https://hko
 
 ## What I look for
 
-**1. Can you turn a judgment into a rule someone else can apply?**
+1. **Can you turn a judgment into a rule someone else can apply?**
 Linguists are good at noticing that language is messy. They are trained to observe patterns in language data and develop explanations for both the patterns and the exceptions. In my work, one of the hardest skills is *operationalizing the mess*: writing down a definition clear enough that two people (or a person and a model) would apply it the same way, and noticing where it fails. A candidate who can turn "this response feels inappropriate" into a rubric with examples and edge cases is much more useful than one who can only describe the nuance.
 
-**2. A technical baseline.**
+2. **A technical baseline.**
 You don't need to be an engineer. But I do expect candidates to be *comfortable with Python,[^2] basic statistics, and working with messy data*. I also expect them to know the vocabulary and basics of ML for data science, for example the difference between training data and a held-out evaluation set, what precision and recall are and when to optimize for each, and at least *roughly how transformers and LLMs work*. These are now table stakes for the roles I hire for.
 
-**3. Fluency with AI coding tools.** 
+3. **Fluency with AI coding tools.** 
 Recently, AI coding tools have become so ubiquitous that the need to manually code a full project from scratch has significantly decreased. In a lot of roles, the emphasis has shifted from writing code to prompting an assistant or agent, then reading, verifying, and debugging the output.[^5] That fluency is now something I look for in candidates, and it would be key to success on my team.
 
-**4. Evidence that they build things.**
+4. **Evidence that they build things.**
 A small corpus, an annotated dataset with design guidelines, an evaluation or an analysis with public code tells me more than a list of courses. It shows that the candidate can start from a question, make decisions, document them, and finish.
 
-**5. Rigor and honesty about results.**
+5. **Rigor and honesty about results.**
 The best candidates sanity-check their own work. They ask "does this make sense?" before reporting a result, they check whether a statistical test's assumptions hold, and they say plainly what a small sample can and can't show. *A modest, well-scoped result with its limitations stated impresses me more than a confident claim.* In an industry setting, an overconfident claim isn't just an academic debate; it can derail a product launch or expose the company to risk. In a technical interview, asking questions about the data and inspecting it before diving in and computing whatever number I asked for is key---I don't want to hire someone who can generate a pretty report but doesn't question its quality.[^1] 
 
-**6. Comfort with imperfect, fast-moving settings.**
+6. **Comfort with imperfect, fast-moving settings.**
 Industry rarely offers a clean problem and unlimited time. I look for people who can make a reasonable decision with incomplete information, state their assumptions, and move on. I also need them to change course when new information arrives, and to accept pragmatic compromises: *rigor about what you know, pragmatism about what you ship*. [Sometimes a simple manual override is good enough](https://hkotek.com/blog/science-engineering-mindset/), as long as you know it's one and have documented it.
 
-**7. Collaboration and team spirit.**
+7. **Collaboration and team spirit.**
 Academic training often rewards individual work and critique: you write your own papers, and as a reviewer you evaluate work you have no stake in, sometimes with finding fault as the main goal. In industry, you build on each other's work, you support each other, and the result belongs to the team. I look for people who make the people around them better: they share credit,[^7] give feedback that helps others improve, and pick up the unglamorous work when the team needs it. *I would never hire someone who'd be a liability to team spirit, no matter how brilliant.* A person who undermines the team costs more than their talent adds.
 
-**8. The ability to explain their work to a non-specialist.**
+8. *The ability to explain their work to a non-specialist.**
 In industry, the audience for your findings is often a product manager or an executive. They need to know what you found, how you know, and why it matters (the *what*, the *how*, and the *so what*). Candidates who can only describe their research in the terms of their subfield struggle here.
 
 
