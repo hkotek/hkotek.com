@@ -41,7 +41,7 @@ Industry rarely offers a clean problem and unlimited time. I look for people who
 Academic training often rewards individual work and critique: you write your own papers, and as a reviewer you evaluate work you have no stake in, sometimes with finding fault as the main goal. In industry, you build on each other's work, you support each other, and the result belongs to the team. I look for people who make the people around them better: they share credit,[^7] give feedback that helps others improve, and pick up the unglamorous work when the team needs it. *I would never hire someone who'd be a liability to team spirit, no matter how brilliant.* A person who undermines the team costs more than their talent adds.
 
 **8. The ability to explain their work to a non-specialist.**
-In industry, the audience for your findings is often a product manager or an executive. They need to know what you found, how you know, and why it matters (**the *what*, the *how*, and the *so what***). Candidates who can only describe their research in the terms of their subfield struggle here.
+In industry, the audience for your findings is often a product manager or an executive. They need to know what you found, how you know, and why it matters (the *what*, the *how*, and the *so what*). Candidates who can only describe their research in the terms of their subfield struggle here.
 
 
 ## What I see missing
@@ -49,14 +49,14 @@ In industry, the audience for your findings is often a product manager or an exe
 ### Awareness
 
 - **Little exposure to non-academic work.** Many students (and some advisors) haven't met a linguist working in industry, so they don't know the titles, the vocabulary, or the day-to-day work.
-- **Little professionalization for non-academic jobs.** Many departments prepare students for the academic job market with CV workshops, job talks, and mock interviews. Very few do the same for industry: resumes, LinkedIn, interview practice, and how to network.
-- **A vocabulary gap.** "*Computational linguist*" appears less often now. The same skills appear under evaluation, data quality, trust and safety, policy, conversation design, and speech roles, among others, and students who only search for "*linguist*" miss most of the openings.
+- **Little professionalization for non-academic jobs.** Many departments prepare students for the academic job market with CV workshops, job talks, and mock interviews. Very few do the same for industry: resumes, LinkedIn, interview practice, supporting internships, and teaching how to network.
+- **A vocabulary gap.** "*Computational/analytical linguist*" and "*language engineer*" are less common now. The same skills appear under evaluation, data quality, policy and compliance, conversation design, and speech roles, among others. Students who only search for "*linguist*" miss most of the openings.
 
 ### Skills
 
-- **Operational thinking.** Students are trained to analyze and to argue, less often to define, measure, and document. When that documentation does happen, it isn't in a form that's easy to include in a website, portfolio, or GitHub repo.
+- **Operational thinking.** Many students are trained to define, measure, and document, especially in experimental subfields. But that work typically stays inside a paper. Students rarely package it as a standalone, reusable artifact (guidelines, a codebook, a documented dataset) that they can include in a website, portfolio, or GitHub repo. They often don't think of it as a skill at all.
 - **Statistics and data skills.** Many students get little training in statistics. Those who do can often run a test but can't tell when it's the wrong one, or why. Sparse tables, missing data, and multiple categories cause trouble.
-- **Coding and practical implementation.** Students are offered few opportunities to learn coding or apply it in practice. Projects focus on new research output, with less emphasis on implementation as an alternative or additional deliverable.
+- **Coding and practical implementation.** Students are offered few opportunities to learn coding or apply it in practice. Projects focus on new research output and analysis, with less emphasis on implementation as an alternative or additional deliverable.
 - **AI tooling fluency.** Students tend toward one of two extremes: relying on LLMs without verifying the output, or avoiding them entirely. Both are a liability in a role where these tools are part of the workflow.
 - **Collaborative work.** Students spend most of their training on individual projects and on critique. They get little practice building on someone else's work, sharing a deliverable, or supporting teammates, which is most of what a job asks for.
 
