@@ -71,7 +71,7 @@ Most of this doesn't require new faculty lines or a new curriculum. **If you do 
 
 ### Culture
 
-1. **Normalize non-academic paths.** Students pick up quickly whether faculty see industry as a failure or as a legitimate, successful career path.[^3] Faculty who can say "here's a person who did that, and here's what they do" make a difference. You don't need to have worked outside academia yourself, but you need to be able to talk about it without judgment.
+1. **Normalize non-academic paths.** Students pick up quickly whether faculty see industry as a failure or as a [legitimate, successful career path](https://hkotek.com/blog/altac-get-started-exploring-options/).[^3] Faculty who can say "here's a person who did that, and here's what they do" make a difference. You don't need to have worked outside academia yourself, but you need to be able to talk about it without judgment.
 
 2. **Bring practitioners in regularly.** Alumni panels and informational interviews cost almost nothing. Hearing "here is what I do all day" changes what students think is possible. Ask your alumni to come back. Build your *community* and maintain it after students graduate, even if they didn't go into an academic career. The *networking* opportunities it will open up for your students will be invaluable.
 
@@ -81,18 +81,18 @@ Most of this doesn't require new faculty lines or a new curriculum. **If you do 
 
 4. **Teach AI literacy.** Whatever path students take, they will work alongside AI tools. They should understand, at a basic level, how language models work and what they can and can't do, and know how to use them well: asking good questions, checking the output, and knowing when not to trust it. Linguistic training is an advantage here, and it opens doors well beyond AI roles: it applies to teaching, research, writing, policy, and any job that involves language.
 
-5. **Add a project, not just a paper.** Ask students to *build something and document it*: a small annotated corpus with a design document or annotation guidelines, a policy or taxonomy proposal, a case study, an evaluation or analysis with public code, a dashboard. Let implementation count as a deliverable alongside, or instead of, a research output. Have them *publish the result in a portfolio, website, or GitHub repo* (minus any restricted data).[^8] It teaches measurement, documentation and (if done as part of a group project) collaboration, and it gives them something to show to potential employers.
+5. **Add a project, not just a paper.** Ask students to [*build something and document it*](https://hkotek.com/blog/altac-get-started-doing-prep/): a small annotated corpus with a design document or annotation guidelines, a policy or [taxonomy proposal](https://hkotek.com/blog/what-is-annotation-taxonomy/), a case study, an evaluation or analysis with public code, a dashboard. Let implementation count as a deliverable alongside, or instead of, a research output. Have them *publish the result in a portfolio, website, or GitHub repo* (minus any restricted data).[^8] It teaches measurement, documentation and (if done as part of a group project) collaboration, and it gives them something to show to potential employers.
 
 6. **Make teamwork part of the training.** Include projects with a shared deliverable, where students depend on each other's code, data or annotations. Teach *constructive feedback*: how to critique work you want to improve, as opposed to work you're judging. Have students reflect on how the team worked, not just on what it produced.
 {: start="3"} 
 
 ### Communication and framing
 
-7. **Offer professionalization for non-academic jobs, not just academic ones.** Many departments run job-market workshops for the academic market (CVs, job talks, mock interviews), but very few do the same for industry. Offer the equivalent: a resume and a LinkedIn profile, practice interviews (including technical and behavioral ones), and a session on informational interviews and networking. Alumni who work in industry are a good source of volunteers for mock interviews and resume reviews.
+7. **Offer professionalization for non-academic jobs, not just academic ones.** Many departments run job-market workshops for the academic market (CVs, job talks, mock interviews), but very few do the same for industry. Offer the equivalent: [a resume](https://hkotek.com/blog/altac-transferable_skills/) and a LinkedIn profile, practice interviews (including technical and behavioral ones), and a session on [informational interviews](https://hkotek.com/blog/altac-informational-interview-questions/) and networking. Alumni who work in industry are a good source of volunteers for mock interviews and resume reviews.
 
 8. **Teach the translation skill explicitly.** Have students present their work to a non-specialist in three minutes: what, how, so what. Repeat it. It helps in job interviews and in grant writing.
 
-9. **Help students name their skills.** A short session on describing a project as skills ("I designed an experiment, collected and analyzed data from 200 participants, and presented the results") is easy to add. Candidates are hired for the skills they bring more than for specific findings, but students often struggle to say what their training gave them.
+9. **Help students name their skills.** A short session on [describing a project as skills](https://hkotek.com/blog/translating-linguist-skills-to-tech-skills/) ("I designed an experiment, collected and analyzed data from 200 participants, and presented the results") is easy to add. Candidates are hired for the skills they bring more than for specific findings, but students often struggle to say what their training gave them.
 
 10. **Incorporate job market prep all along the way.** Help students see how their work ties into their potential career after school, not just right before they graduate. What can they take from their project and put on their resume? What can they quantify? What jobs can it tie into? Have those conversations at the end of each course, and with advisees once or twice a year.
 {: start="7"} 
