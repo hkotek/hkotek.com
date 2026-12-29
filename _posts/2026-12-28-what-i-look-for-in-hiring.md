@@ -40,7 +40,7 @@ Industry rarely offers a clean problem and unlimited time. I look for people who
 7. **Collaboration and team spirit.**
 Academic training often rewards individual work and critique: you write your own papers, and as a reviewer you evaluate work you have no stake in, sometimes with finding fault as the main goal. In industry, you build on each other's work, you support each other, and the result belongs to the team. I look for people who make the people around them better: they share credit,[^7] give feedback that helps others improve, and pick up the unglamorous work when the team needs it. *I would never hire someone who'd be a liability to team spirit,[^9] no matter how brilliant.* A person who undermines the team costs more than their talent adds.
 
-8. *The ability to explain their work to a non-specialist.**
+8. **The ability to explain their work to a non-specialist.**
 In industry, the audience for your findings is often a product manager or an executive. They need to know what you found, how you know, and why it matters (the *what*, the *how*, and the *so what*). Candidates who can only describe their research in the terms of their subfield struggle here.
 
 
