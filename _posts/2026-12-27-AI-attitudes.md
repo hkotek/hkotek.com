@@ -50,6 +50,12 @@ I don't have complete answers, but I do know that the generative AI space needs 
 *If you are attending the LSA Annual Meeting in San Francisco this January, come find me at LEXING. We will be discussing exactly these topics, and I am always happy to chat about the industry landscape or open roles on my team.*
 <!-- REMOVE after Jan 9, 2027 -->
 
+
+&nbsp;
+
+
+*Note: this post reflects my own views, based on my experience leading a team and working with linguists and other social scientists in industry. They are not the views of my employer.*
+
 &nbsp;
 
 #### Notes
